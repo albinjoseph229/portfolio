@@ -231,7 +231,7 @@ section {
   border-radius: 50%;
   object-fit: cover;
   object-position: center 65%;
-  transform: translate(-15%, -4%) scale(1.4);
+  transform: translateY(-4%) scale(1.4);
 }
 
 #profile .section__pic-container {
